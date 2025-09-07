@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "fullcalendar": "^6.1.19",
+    "gsap": "^3.13.0",
+    "oddevenfinderseasyway": "^1.0.0",
+    "swiper": "^11.2.10"
+  }
+}
